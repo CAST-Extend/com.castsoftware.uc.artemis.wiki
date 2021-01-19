@@ -47,7 +47,7 @@ If some files are missing in the workspace, you'll see the message associated to
 
 ***
 ### ⚠️ If the Demeter Extension is not installed, follow this instructions. 
-#### You can skip it if the Demeter jar is present in the plugin folder of Neo4J
+#### You can skip it if the Demeter jar is present in the Neo4J's plugin folder 
 
 Take the .jar package named 'friendly-neo4j-exporter-1.3-ALPHA.jar' in the extracted archive. Drag & drop this file in the Neo4j plugin folder ( By default this folder is located in %CAST IMAGING INSTALLATION FOLDER%\neo4j\plugins )
 
