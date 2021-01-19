@@ -25,6 +25,7 @@ None
 ## Roadmap
 ### Next release 
 - .Net Detector
+- Interaction detector Cobol V2 & Java
 
 
 ## Release Notes
