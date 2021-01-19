@@ -1,5 +1,6 @@
-# Artemis - Automatic framework detector for CAST Imaging
-
+# Artemis extension
+ Artemis : Automatic Framework Detector extension for CAST Imaging
+ 
 ## Introduction 
 
 The Artemis is a project whose ambition is to automatically discover the frameworks in Imaging.
@@ -13,11 +14,11 @@ It necessitates the version 4.0 or superior of the Neo4j database
 ## How to install the extension
 
 ### Configuration instructions
-_For more information, please refer to the ["Install the extension" page](https://github.com/CAST-Extend/com.castsoftware.uc.artemis/wiki/Install-the-extension)_
+_For more information, please refer to the ["Install the extension" page](https://github.com/CAST-Extend/)_
 
 ## How to use the extension
 
-_For more information, please refer to the ["Use the Artemis extension" page](https://github.com/CAST-Extend/com.castsoftware.uc.artemis/wiki/Functionalities)_
+_For more information, please refer to the ["Use the Artemis extension" page](https://github.com/CAST-Extend/)_
 
 ## Known issues
 None
@@ -25,12 +26,11 @@ None
 ## Roadmap
 ### Next release 
 - .Net Detector
-- Interaction detector Cobol V2 & Java
 
 
 ## Release Notes
-### Version 2.2.0 
-- Java Detector
+### Version 2.0.0 
+- Java Detector ( Beta version )
 - Cobol enriched metamodel
 
 ## Contributing to the project 
