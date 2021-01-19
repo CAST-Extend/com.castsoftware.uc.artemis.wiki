@@ -20,7 +20,7 @@ You can find this information in CAST Imaging by looking at the URL displayed. E
     CALL artemis.launch.detection("Recipe", "Cobol")
 ```
 
-Once the detection is complete, a XLS report containing the different findings will be created in the Artemis folder repository under _reports/_
+Once the detection is complete, a XLS report containing the different findings will be created in the Artemis workspace repository under _reports/_
 
 Example of report after the analysis of a Cobol application :
 
