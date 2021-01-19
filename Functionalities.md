@@ -20,6 +20,12 @@ You can find this information in CAST Imaging by looking at the URL displayed. E
     CALL artemis.launch.detection("Recipe", "Cobol")
 ```
 
+Once the detection is complete, a XLS report containing the different findings will be created in the Artemis folder repository under _reports/_
+
+Example of report after the analysis of a Cobol application :
+
+![Example of findings in the application](https://github.com/CAST-Extend/com.castsoftware.uc.artemis/blob/main/documentation/Github/ExampleResults.png)
+
 ## Utilities
 #### Set the workspace
 Change the path of the Artemis workspace. The workspace corresponds to the installation folder.
