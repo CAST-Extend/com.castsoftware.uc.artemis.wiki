@@ -8,9 +8,10 @@ To launch the detection on an application, you can execute the following command
 
 On version 2.0.0, the languages supported are:
 
-| Language | Google parsing     | Repository search                  | Interaction detection |
-|----------|--------------------|------------------------------------|-----------------------|
-| Cobol    | `true`             | None                               | Beta                  |
+| Language | Google parsing     | Repository search                  | Interaction detection     |
+|----------|--------------------|------------------------------------|---------------------------|
+| Cobol    | `true`             | None                               | Beta                      |
+| Cobol ( Beta )   | `true`     | Coming in the next release         | Coming in the next release|
 
 💡 Replace "ApplicationName" by the name of the application you are actually working on. 
 You can find this information in CAST Imaging by looking at the URL displayed. Example :
