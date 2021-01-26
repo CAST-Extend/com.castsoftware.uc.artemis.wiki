@@ -14,11 +14,11 @@ It necessitates the version 4.0 or superior of the Neo4j database
 ## How to install the extension
 
 ### Configuration instructions
-_For more information, please refer to the ["Install the extension" page](https://github.com/CAST-Extend/)_
+_For more information, please refer to the ["Install the extension" page](https://github.com/CAST-Extend/com.castsoftware.uc.artemis/wiki/Install-the-extension)_
 
 ## How to use the extension
 
-_For more information, please refer to the ["Use the Artemis extension" page](https://github.com/CAST-Extend/)_
+_For more information, please refer to the ["Use the Artemis extension" page](https://github.com/CAST-Extend/com.castsoftware.uc.artemis/wiki/Functionalities)_
 
 ## Known issues
 None
