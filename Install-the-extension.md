@@ -5,9 +5,15 @@ The extension comes as a Nupkg. Once extracted ( you need to extract it as an ar
 You can launch the executable. The installer will guide you through the different steps, and install the Artemis workspace.
  
 ## Install the Neo4j extension
-Take the .jar package named 'artemis.jar' in the extracted archive. Drag & drop this file in the Neo4j plugin folder ( By default this folder is located in %CAST IMAGING INSTALLATION FOLDER%\neo4j\plugins )
 
-After this operation, you'll have to restart your Neo4J instance. The service to restart is labeled "CAST Imaging System - Neo4j Graph Database"
+Launch the _Artemis.exe_ installer and select where to install the ArtemisWorkspace.
+Click on continue to install Demeter to the selected directory. You can choose to install it anywhere on your machine as long as you have the administrator access to the folder.
+
+Once the installation finished, go to the directory specified in the installation. 
+You should find the different files related to the extension along with a PowerShell Script named "post_install.ps1".
+
+Open a **Administrator** PowerShell prompt in this specific directory and launch the script. ⚠️ The script will not be executed without the administrator access.  
+Follow the instructions displayed on the installer, and change the parameters if necessary. 
 
 💡 If you try to replace an existing plugin file, you'll have to stop the instance first.
 
