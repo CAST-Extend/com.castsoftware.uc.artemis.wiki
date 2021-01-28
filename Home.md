@@ -1,4 +1,4 @@
-# Artemis extension
+# Artemis : Automatic Framework Detector
  Artemis : Automatic Framework Detector extension for CAST Imaging
  
 ## Introduction 
